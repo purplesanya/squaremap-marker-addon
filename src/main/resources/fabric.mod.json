@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "squaremapaddon",
+	"version": "${version}",
+	"name": "SquareMap Marker Addon",
+	"description": "Persistent categorized markers and custom icons for SquareMap.",
+	"authors": [
+		"Project contributors"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/squaremapaddon/icon.png",
+	"environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.mapaddon.SquareMapAddon"
+    ]
+  },
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
